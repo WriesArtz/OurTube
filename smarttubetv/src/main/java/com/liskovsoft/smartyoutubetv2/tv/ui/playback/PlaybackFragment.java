@@ -188,8 +188,18 @@ public class PlaybackFragment extends SeekModePlaybackFragment implements Playba
      */
     private void updatePlayerBackground() {
         if (isOverlayShown()) {
-            setBackgroundResource(isSuggestionsShown() ? R.drawable.player_background_suggestions : R.drawable.player_background_controls);
+            boolean glass = isGlassScheme();
+            if (isSuggestionsShown()) {
+                setBackgroundResource(glass ? R.drawable.player_background_suggestions_glass : R.drawable.player_background_suggestions);
+            } else {
+                setBackgroundResource(glass ? R.drawable.player_background_controls_glass : R.drawable.player_background_controls);
+            }
         }
+    }
+
+    private boolean isGlassScheme() {
+        return getContext() != null &&
+                MainUIData.instance(getContext()).getColorScheme().nameResId == R.string.color_scheme_glass;
     }
 
     // NOTE: depending of SDK version Start/Stop may be called with delay (SDK_INT > 23) or not called at all (PIP/Dialogs)!
