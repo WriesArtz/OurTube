@@ -421,6 +421,13 @@ public class MainUIData extends DataChangeBase implements ProfileChangeListener 
                 "App.Theme.Leanback.Blue.OLED.Browse",
                 "App.Theme.Leanback.Blue.Preferences",
                 mContext));
+        // OurTube: keep appended last, the scheme index is persisted in prefs
+        mColorSchemes.add(new ColorScheme(
+                R.string.color_scheme_glass,
+                "App.Theme.Glass.Player",
+                "App.Theme.Glass.Browse",
+                "App.Theme.Glass.Preferences",
+                mContext));
     }
 
     private void restoreState() {

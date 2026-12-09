@@ -248,4 +248,37 @@
         <item name="cardSelectedBackground">@color/card_selected_background_white_grey</item>
     </style>
     <!--  End Color scheme: Dark Blue (OLED)  -->
+
+    <!--  Color scheme: Glass (OurTube). Static gradients only, tuned for old Android 11 TV boxes  -->
+    <style name="ProgressBarHorizontal.Glass" parent="@android:style/Widget.ProgressBar.Horizontal">
+        <item name="android:progressDrawable">@drawable/progress_bar_glass</item>
+    </style>
+    <style name="App.Theme.Glass.Player" parent="App.Theme.Leanback.Player">
+        <item name="android:windowBackground">@color/glass_bg_bottom</item>
+        <item name="playbackProgressPrimaryColor">@color/glass_accent</item>
+        <item name="playbackProgressSecondaryColor">@color/glass_accent_dark</item>
+        <item name="playbackControlsIconHighlightColor">@color/glass_accent</item>
+        <item name="cardProgressStyle">@style/ProgressBarHorizontal.Glass</item>
+        <item name="shelfBackground">@drawable/glass_background</item>
+        <item name="cardDefaultBackground">@color/glass_card</item>
+        <item name="cardSelectedBackground">@color/glass_card_selected</item>
+        <item name="brandColor">@color/glass_accent_dark</item>
+        <item name="android:colorAccent" tools:targetApi="21">@color/glass_accent</item>
+    </style>
+    <style name="App.Theme.Glass.Browse" parent="App.Theme.Leanback.Browse">
+        <item name="android:windowBackground">@drawable/glass_background</item>
+        <item name="brandColor">@color/glass_accent_dark</item>
+        <item name="brandAccentColor">@color/glass_accent</item>
+        <item name="shelfBackground">@drawable/glass_background</item>
+        <item name="cardDefaultBackground">@color/glass_card</item>
+        <item name="cardSelectedBackground">@color/glass_card_selected</item>
+        <item name="cardProgressStyle">@style/ProgressBarHorizontal.Glass</item>
+        <item name="appLogo">@null</item>
+        <item name="android:colorAccent" tools:targetApi="21">@color/glass_accent</item>
+    </style>
+    <style name="App.Theme.Glass.Preferences" parent="App.Theme.Leanback.Preferences">
+        <item name="android:colorPrimary" tools:targetApi="21">@color/glass_accent_dark</item>
+        <item name="android:colorAccent" tools:targetApi="21">@color/glass_accent</item>
+    </style>
+    <!--  End Color scheme: Glass  -->
 </resources>

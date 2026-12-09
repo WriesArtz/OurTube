@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- OurTube "Glass" scheme. All colors are opaque on purpose: no alpha blending on old TV boxes. -->
+<resources>
+    <color name="glass_bg_top">#0E2240</color>
+    <color name="glass_bg_bottom">#04070D</color>
+    <color name="glass_glow">#1F4F8F</color>
+    <color name="glass_card">#16294A</color>
+    <color name="glass_card_selected">#E6F1FF</color>
+    <color name="glass_accent">#5CC8FF</color>
+    <color name="glass_accent_dark">#173E66</color>
+    <color name="glass_accent_light">#9ADFFF</color>
+    <color name="glass_track">#33FFFFFF</color>
+</resources>
